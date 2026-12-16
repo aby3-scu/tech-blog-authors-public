@@ -54,5 +54,13 @@
     "role": "セキュリティエンジニア（Splunk設計・構築）",
     "bio": "Splunk Core Certified Consultant。前職はネットワークエンジニア。現在はSplunkの設計・構築を中心に、セキュリティ基盤の構築に携わっている。",
     "gradient": "linear-gradient(135deg,#f97316,#9a3412)"
+  },
+      {
+    "hatenaId": "aby3-mkonno",
+    "initials": "MK",
+    "name": "今野 仁暉",
+    "role": "セキュリティエンジニア（Splunk設計・構築）",
+    "bio": "Splunk Enterprise Certified Admin取得済み。現在は、Splunkの上位資格取得に向けて学習中。",
+    "gradient": "linear-gradient(135deg,#f97316,#9a3412)"
   }
 ]
